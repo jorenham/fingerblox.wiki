@@ -3,4 +3,11 @@ image::https://github.com/jorenham/fingerblox/blob/master/Images/fingerblox_grap
 Fingerblox offers a stand-alone solution for fingerprint acquisition, management, and detection. Only an Android Smartphone
 is required. 
 
+* Just your phone
+* All build-in
+* No external devices
+* No internet to work
+* Tampered Block-chain Database
+
+
 
