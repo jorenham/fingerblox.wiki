@@ -5,7 +5,7 @@
 Finger box offers a stand-alone solution for biometrics. Offering an all-in-one system that enables the acquisition, storage, managment and authentication of human fingerprints. Developed for Android Systems, Finglerblox runs on
 smartphones, taking advantages of their hi-resolution camera for extraction and recognition combined with Java OpenCV libraries and a tamper-proof blockchain for safety storage. it allows fast, cheap, mobile, systems for human authentication.
 
-
+[[https://github.com/jorenham/fingerblox/blob/master/Images/fingerblox_graphic.png]]
    
 
 
